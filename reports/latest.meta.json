@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source_week": {
     "year": 2026,
-    "week": 48
+    "week": 49
   },
-  "pdf_sha256": "2ff3d7e8d352e88d08d8feaae2be932e398b2c4935e62ba3bbe211173ed158fe",
-  "ai_sha256": "56b9a7f2980b265315f91419542c96584c6b1268f55389e0bd74911cd811b95b",
-  "history_sha256": "604980994f5ff7944bafb96c66f11c3040963fc6cb3dc00a9d31b5763cd4d4aa"
+  "pdf_sha256": "db978f6f83612d26f6c0e74921fd0e22ac87fdf76812d525087735d5836e137d",
+  "ai_sha256": "14a2df5d252bf23dc8b7bf5ae6ef6650f826e64deaf68963019cb9bfc9c28169",
+  "history_sha256": "a413b5c0afd391aa045bf8af503933ef9263ff819b421f106e58927476d99260"
 }
