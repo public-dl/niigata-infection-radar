@@ -17,12 +17,12 @@
     ],
     "generated_by": "scripts/backfill.py",
     "weeks_discovered": 88,
-    "weeks_ok": 100,
-    "weeks_with_age_data": 100,
+    "weeks_ok": 101,
+    "weeks_with_age_data": 101,
     "weeks_failed": 0,
-    "updated_at": "2026-12-03T20:44:18+09:00",
+    "updated_at": "2026-12-11T00:37:37+09:00",
     "updated_by": "scripts/update.py",
-    "weeks_with_region_counts": 13
+    "weeks_with_region_counts": 14
   },
   "weeks": [
     {
@@ -7816,6 +7816,97 @@
           "expected_rate": 22.51,
           "age_rate_sum": 22.5,
           "rate_difference": -0.01
+        },
+        "strategy": "age_counts_and_per_sentinel"
+      }
+    },
+    {
+      "year": 2026,
+      "week": 49,
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "label": "R8/11/30–12/6",
+      "prefecture": 27.85,
+      "regions": {
+        "新潟市": 22.89,
+        "新発田": 30.0,
+        "新津": 24.0,
+        "三条": 27.4,
+        "長岡": 37.86,
+        "魚沼": 25.0,
+        "南魚沼": 44.33,
+        "十日町": 45.5,
+        "柏崎": 32.0,
+        "糸魚川": 18.5,
+        "村上": 36.5,
+        "佐渡": 6.0,
+        "上越": 22.5
+      },
+      "region_counts": {
+        "新潟市": 412.0,
+        "新発田": 120.0,
+        "新津": 48.0,
+        "三条": 137.0,
+        "長岡": 265.0,
+        "魚沼": 50.0,
+        "南魚沼": 133.0,
+        "十日町": 91.0,
+        "柏崎": 64.0,
+        "糸魚川": 37.0,
+        "村上": 73.0,
+        "佐渡": 12.0,
+        "上越": 90.0
+      },
+      "age_counts": {
+        "0歳": 10.0,
+        "1～4歳": 163.0,
+        "5～9歳": 348.0,
+        "10～14歳": 265.0,
+        "15～19歳": 88.0,
+        "20～59歳": 420.0,
+        "60歳以上": 238.0
+      },
+      "age_per_sentinel": {
+        "0歳": 0.18,
+        "1～4歳": 2.98,
+        "5～9歳": 6.33,
+        "10～14歳": 4.82,
+        "15～19歳": 1.6,
+        "20～59歳": 7.64,
+        "60歳以上": 4.33
+      },
+      "topic": "インフルエンザの注意報を発令しています。（別紙1参照）\n○県内では定点当たりの報告数が前週の22.51から今週は27.85に増加しており、警報基準 （定点当たり30）に迫っています。\n○学校等で集団発生が大幅に増加しているほか、児童福祉施設でも集団発生が引き続き見ら れているため、注意が必要です。\n○発熱や咳などの症状がある場合は、外出を控えてください。\n○やむを得ず外出される場合にはマスクを着用するとともに、手洗いの励行など基本的な感染対策の徹底をお願いします。​\nインフルエンザに注意しましょう - 新潟県ホームページ\n令和8年度 今冬の急性呼吸器感染症（ARI）総合対策｜厚生労働省\n＜外部リンク＞",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/kanyaku/shuho0849.html",
+      "source_excel": "https://www.pref.niigata.lg.jp/uploaded/attachment/518663.xlsx",
+      "verification": {
+        "method": "niigata_main_table",
+        "niigata_topic_value": null,
+        "prefecture_count": 1532.0
+      },
+      "_parser": {
+        "sheet": "入力シート",
+        "title_row": 1,
+        "header_row": 2,
+        "flu_row": 3,
+        "value_row": 4,
+        "region_count": 13,
+        "strategy": "main_regional_table_only"
+      },
+      "_age_parser": {
+        "sheet": "入力シート",
+        "title_row": 49,
+        "header_row": 49,
+        "flu_row": 50,
+        "count_row": 50,
+        "rate_row": 51,
+        "raw_age_columns": 7,
+        "verification": {
+          "expected_count": 1532.0,
+          "age_count_sum": 1532.0,
+          "count_difference": 0.0,
+          "expected_rate": 27.85,
+          "age_rate_sum": 27.88,
+          "rate_difference": 0.03
         },
         "strategy": "age_counts_and_per_sentinel"
       }
